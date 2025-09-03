@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "vectorial-database-api"
+version = "0.1.0"
+description = ""
+authors = ["williamelias <williameliasalves@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+openai = "^1.104.2"
+fastapi = {extras = ["uvicorn"], version = "^0.116.1"}
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
