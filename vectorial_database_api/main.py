@@ -1,8 +1,5 @@
 from fastapi import FastAPI
+from vectorial_database_api.api.routes.vector_controller import router as vector_router
 
 app = FastAPI()
-
-
-@app.get("/")
-async def root():
-    return {"message": "Hello World"}
+app.include_router(vector_router)
